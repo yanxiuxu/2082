@@ -1,4 +1,4 @@
-# 产物固定叫 Code —— 仓库式 OJ 的评测脚本一般 clone 后跑 `make`，再执行 ./Code
+# 产物名必须是 code（小写）—— 评测机在仓库根目录找这个名字
 # 源文件放仓库根，文件名跟仓库同名（如 1234.cpp）
 # 用法：make / make run / make clean
 
@@ -6,7 +6,7 @@ CXX      ?= g++
 CXXFLAGS ?= -std=c++17 -O2 -Wall -Wextra
 LDFLAGS  ?=
 
-TARGET   ?= Code
+TARGET   ?= code
 
 # 根目录的 .cpp 全收，多文件也编；万一放进了子目录再兜底找一层
 SOURCES := $(wildcard *.cpp)
