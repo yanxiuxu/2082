@@ -1,0 +1,14 @@
+# 编译产物，别提交
+Code
+*.o
+*.d
+a.out
+
+# 本地测试数据
+in.txt
+out.txt
+*.in
+*.out
+
+.vscode/
+.idea/
